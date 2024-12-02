@@ -1,6 +1,6 @@
 <html><body><ul>
-	<li>Alloy Forgery [2.1.2+1.20] by glisco</li>
-	<li><a href="https://ultrusmods.me/mod/altorigingui/">AltOriginGui</a> [1.1.1] by UltrusBot</li>
+	<li><a href="https://modrinth.com/mod/alloy-forgery">Alloy Forgery</a> [2.1.2+1.20] by glisco</li>
+	<li><a href="https://modrinth.com/mod/altorigingui">AltOriginGui</a> [1.1.1] by UltrusBot</li>
 	<li><a href="https://modrinth.com/mod/ambientsounds">AmbientSounds</a> [6.1.3] by CreativeMD</li>
 	<li><a href="https://modrinth.com/mod/animated-doors">Animated Doors</a> [1.0] by Miraculixx</li>
 	<li><a href="https://modrinth.com/mod/antique-atlas">Antique Atlas</a> [2.10.0+1.20] by Hunternif, tyra314, Sisby folk. Contributions by Kenkron, asiekierka, Haven King, TheCodeWarrior, osipxd, coolAlias, TehNut, lumiscosity, frodolon</li>
