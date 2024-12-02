@@ -4,11 +4,11 @@
 	<li><a href="https://modrinth.com/mod/ambientsounds">AmbientSounds</a> [6.1.3] by CreativeMD</li>
 	<li><a href="https://modrinth.com/mod/animated-doors">Animated Doors</a> [1.0] by Miraculixx</li>
 	<li><a href="https://modrinth.com/mod/antique-atlas">Antique Atlas</a> [2.10.0+1.20] by Hunternif, tyra314, Sisby folk. Contributions by Kenkron, asiekierka, Haven King, TheCodeWarrior, osipxd, coolAlias, TehNut, lumiscosity, frodolon</li>
-	<li><a href="https://minecraft.curseforge.com/projects/appleskin">AppleSkin</a> [2.5.1+mc1.20] by squeek502</li>
-	<li><a href="https://architectury.github.io/architectury-documentations/">Architectury</a> [9.2.14] by shedaniel</li>
-	<li>AutoTag Convention [2.0.2+1.20] by Apace, Will BL</li>
+	<li><a href="https://modrinth.com/mod/appleskin">AppleSkin</a> [2.5.1+mc1.20] by squeek502</li>
+	<li><a href="https://modrinth.com/mod/architectury-api/">Architectury</a> [9.2.14] by shedaniel</li>
+	<li><a href="https://modrinth.com/mod/autotag">AutoTag Convention</a> [2.0.2+1.20] by Apace, Will BL</li>
 	<li><a href="https://modrinth.com/mod/azurelib">AzureLib</a> [2.0.39] by AzureDoom, Gecko, Eliot, Chappie, DerToaster, Tslat, Bvanseg</li>
-	<li>BadOptimizations [2.2.0] by Thosea</li>
+	<li><a href="https://modrinth.com/mod/badoptimizations">BadOptimizations</a> [2.2.0] by Thosea</li>
 	<li><a href="https://biomemakeover.laserknights.com">Biome Makeover</a> [1.20.1-1.11.4] by LASER KNIGHTS</li>
 	<li><a href="https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty">BiomesOPlenty</a> [19.0.0.91] by Adubbz, Forstride</li>
 	<li><a href="https://modrinth.com/mod/blur-fabric">Blur (Fabric)</a> [3.1.0] by tterrag1098, Motschen, Pyrofab, backryun, byquanton</li>
