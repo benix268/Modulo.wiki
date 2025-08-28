@@ -1,0 +1,1 @@
+Just a modpack for use with friends! Optimisation is abismal and there's no real directive but it sure has a lotta stuff ;)
