@@ -1,13 +1,11 @@
 <html><body><ul>
-	<li>Abridged by Apollo</li>
-	<li>Ad Astra by Alex Nijjar</li>
-	<li>Additional Additions by Dqu1J</li>
+	<li><a href="https://modrinth.com/mod/abridged">Abridged</a> by Apollo</li>
+	<li><a href="https://modrinth.com/mod/ad-astra">Ad Astra</a> by Alex Nijjar</li>
+	<li><a href="https://modrinth.com/mod/addadd">Additional Additions</a> by Dqu1J</li>
 	<li><a href="https://www.curseforge.com/minecraft/mc-mods/additional-structures-fabric">Additional Structures</a> by XxRexRaptorxX</li>
-	<li><a href="https://www.curseforge.com/minecraft/mc-mods/advancementinfo">AdvancementInfo</a> by Giselbaer</li>
-	<li>AdvancementsSearch by diskree</li>
 	<li><a href="https://www.curseforge.com/minecraft/mc-mods/adventurez">AdventureZ</a> by Globox_Z</li>
 	<li><a href="https://github.com/Fuzss/airhop">Air Hop</a> by Fuzs</li>
-	<li>Alloy Forgery by glisco</li>
+	<li><a href="https://modrinth.com/mod/alloy-forgery">Alloy Forgery</a> by glisco</li>
 	<li><a href="https://github.com/frikinjay/almanac">Almanac</a> by frikinjay</li>
 	<li><a href="https://ultrusmods.me/mod/altorigingui/">AltOriginGui</a> by UltrusBot</li>
 	<li><a href="https://www.curseforge.com/minecraft/mc-mods/ambient-environment">Ambient Environment</a> by Jaredlll08</li>
@@ -15,7 +13,7 @@
 	<li><a href="https://www.curseforge.com/minecraft/mc-mods/amecs">Amecs</a> by Siphalor</li>
 	<li><a href="https://github.com/FoundationGames/Animatica">Animatica</a> by FoundationGames</li>
 	<li><a href="https://modrinth.com/mod/antique-atlas">Antique Atlas</a> by Hunternif, tyra314, Sisby folk. Contributions by Kenkron, asiekierka, Haven King, TheCodeWarrior, osipxd, coolAlias, TehNut, lumiscosity, frodolon</li>
-	<li>Antique Atlas Compass HUD by murphy_slaw</li>
+	<li><a href="https://modrinth.com/mod/antique-atlas-compass-hud">Antique Atlas Compass HUD</a> by murphy_slaw</li>
 	<li><a href="https://minecraft.curseforge.com/projects/appleskin">AppleSkin</a> by squeek502</li>
 	<li><a href="https://architectury.github.io/architectury-documentations/">Architectury</a> by shedaniel</li>
 	<li><a href="https://www.curseforge.com/minecraft/mc-mods/artifacts">Artifacts</a> by ochotonida, Florens</li>
